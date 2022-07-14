@@ -8,6 +8,9 @@ Welcome to the Gaia-Hackathon wiki!
 
 * Coding with IPFS and Filecoin [link](https://www.youtube.com/watch?v=C8M6e0scxms)
 
+## Dev
+
+* "Getting started" docs + Office hours + Schedule 15 minutes mentorship meeting [link](https://hackathons.filecoin.io/#start-building)
 
 ## Other
 
@@ -43,5 +46,11 @@ Welcome to the Gaia-Hackathon wiki!
 - <img width="1423" alt="Screenshot 2022-07-14 at 13 32 52" src="https://user-images.githubusercontent.com/32847203/178983717-6607678b-1487-4e14-aa0e-63a886b34648.png">
 - <img width="1423" alt="Screenshot 2022-07-14 at 13 33 07" src="https://user-images.githubusercontent.com/32847203/178983748-94908d56-71c5-4b1b-b663-80344a133479.png">
 - <img width="1423" alt="Screenshot 2022-07-14 at 13 33 18" src="https://user-images.githubusercontent.com/32847203/178983752-c64e13ed-dc43-4c5e-811a-4144309f2b8d.png">
+- <img width="1423" alt="Screenshot 2022-07-14 at 18 10 15" src="https://user-images.githubusercontent.com/32847203/179046121-af56f570-6190-4607-9d9b-92e0f4be6e2d.png">
+- <img width="1423" alt="Screenshot 2022-07-14 at 18 09 01" src="https://user-images.githubusercontent.com/32847203/179046133-862f5fc7-7d88-48bc-9f9d-b162d1edf38a.png">
+- <img width="1423" alt="Screenshot 2022-07-14 at 18 08 25" src="https://user-images.githubusercontent.com/32847203/179046143-cd950d4e-0d9b-47a1-a25f-18293f1ce057.png">
+- <img width="1423" alt="Screenshot 2022-07-14 at 18 07 41" src="https://user-images.githubusercontent.com/32847203/179046147-8528997b-7e69-4b93-b014-c452dad782b1.png">
+- <img width="1423" alt="Screenshot 2022-07-14 at 18 27 53" src="https://user-images.githubusercontent.com/32847203/179046150-d601e320-7f2b-4557-b2d2-e194f00663d6.png">
+- <img width="1423" alt="Screenshot 2022-07-14 at 18 27 43" src="https://user-images.githubusercontent.com/32847203/179046152-2119ec77-7076-4a19-a2cf-29bd2aa3b5a4.png">
 
 
