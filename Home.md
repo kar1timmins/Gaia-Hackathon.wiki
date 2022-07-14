@@ -9,6 +9,9 @@ Welcome to the Gaia-Hackathon wiki!
 * Coding with IPFS and Filecoin [link](https://www.youtube.com/watch?v=C8M6e0scxms)
 
 
+## Other
+
+* Awesome IPFS - Useful resources for using IPFS [link](https://github.com/ipfs/awesome-ipfs)
 
 # Research Materials
 
